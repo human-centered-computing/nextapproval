@@ -1,5 +1,7 @@
 # NextApproval
 
+![Next Approval: Yetkili insanın kararını kaydeder](assets/module-cover.webp)
+
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
 > Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
@@ -7,6 +9,10 @@
 > [Kaynak tanım](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextApproval/README.tr.md) · [Planlama ve analiz](https://github.com/human-centered-computing/nextroadmap/tree/main/NextApproval)
 
 > **Yerelleştirme standardı:** İngilizce esas, varsayılan ve yedek dildir; Almanca, Türkçe ve Arapça zorunlu seçilebilir çevirilerdir. Mevcut ek diller korunabilir. Bkz. [HCC politikası](https://github.com/human-centered-computing/.github/blob/main/POLICIES.md#10-multilingual-and-universal-design).
+
+## NextLife içindeki konumu
+
+![Next Approval: Yetkili insanın kararını kaydeder. Sürüme bağlı karar.](assets/module-relationships.tr.svg)
 
 ## Depo ve modül bağımlılıkları
 
