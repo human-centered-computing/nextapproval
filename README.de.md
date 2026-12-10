@@ -1,6 +1,8 @@
 # NextApproval
 
-![Next Approval: Erfasst die befugte menschliche Entscheidung](assets/module-cover.webp)
+**NextLife-Modul.**
+
+![NextApproval: Erfasst die befugte menschliche Entscheidung](assets/module-cover.webp)
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
@@ -12,7 +14,7 @@
 
 ## Rolle in NextLife
 
-![Next Approval: Erfasst die befugte menschliche Entscheidung. Entscheidung zur Revision.](assets/module-relationships.de.svg)
+![NextApproval: Erfasst die befugte menschliche Entscheidung. Entscheidung zur Revision.](assets/module-relationships.de.svg)
 
 ## Repository und Modulabhängigkeiten
 

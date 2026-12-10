@@ -1,6 +1,8 @@
 # NextApproval
 
-![Next Approval: Records the authorized human decision](assets/module-cover.webp)
+**NextLife module.**
+
+![NextApproval: Records the authorized human decision](assets/module-cover.webp)
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
@@ -12,7 +14,7 @@
 
 ## Place in NextLife
 
-![Next Approval: Records the authorized human decision. Decision bound to the revision.](assets/module-relationships.en.svg)
+![NextApproval: Records the authorized human decision. Decision bound to the revision.](assets/module-relationships.en.svg)
 
 ## Repository and module dependencies
 

@@ -1,6 +1,8 @@
 # NextApproval
 
-![Next Approval: Yetkili insanın kararını kaydeder](assets/module-cover.webp)
+**NextLife modülü.**
+
+![NextApproval: Yetkili insanın kararını kaydeder](assets/module-cover.webp)
 
 [English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
 
@@ -12,7 +14,7 @@
 
 ## NextLife içindeki konumu
 
-![Next Approval: Yetkili insanın kararını kaydeder. Sürüme bağlı karar.](assets/module-relationships.tr.svg)
+![NextApproval: Yetkili insanın kararını kaydeder. Sürüme bağlı karar.](assets/module-relationships.tr.svg)
 
 ## Depo ve modül bağımlılıkları
 
