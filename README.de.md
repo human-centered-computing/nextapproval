@@ -2,9 +2,26 @@
 
 **NextLife-Modul.**
 
+**Sprache wählen:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![NextApproval: Erfasst die befugte menschliche Entscheidung](assets/module-cover.webp)
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+## Rolle in NextLife
+
+Dokumentiert die Entscheidung der befugten Person zur geprüften Projektfassung.
+
+### Umfang und Schutzmaßnahmen
+
+Die Freigabe gilt für die geprüfte Fassung. Eine ersetzte oder fehlende Freigabe erlaubt kein Weiterarbeiten.
+
+## Zugehörige Module
+
+- [NextResult](https://github.com/human-centered-computing/nextresult/blob/main/README.de.md) · Bewertet anhand von Rückmeldungen und weiteren Nachweisen, welchen Nutzen und welche Schäden Menschen erfahren.
+- [NextAI](https://github.com/human-centered-computing/nextai/blob/main/README.de.md) · Gemeinsame Infrastruktur für Modelle und Werkzeuge. Sie prüft vor einer Handlung die Berechtigung und die erforderliche Freigabe.
+- [NextCouncil](https://github.com/human-centered-computing/nextcouncil/blob/main/README.de.md) · Befugte Menschen legen ethische Regeln fest und entscheiden im Rahmen ihres Mandats über Projektfreigaben. NextApproval dokumentiert die Entscheidungen.
+- [NextRole](https://github.com/human-centered-computing/nextrole/blob/main/README.de.md) · Legt fest, wer welche Handlungen in welchem Rahmen ausführen darf.
+
+## Vorhandene Dokumentation
 
 > Dieses private Repository wurde anhand der Framework-Spezifikation eingerichtet. Implementierung, Veröffentlichung und Betriebsreife erfordern eine gesonderte Prüfung. Originalmaterial und Historie bleiben im Framework erhalten.
 >

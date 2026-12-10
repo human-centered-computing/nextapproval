@@ -1,6 +1,31 @@
 # NextApproval
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+**وحدة NextLife.**
+
+**اختر اللغة:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
+![NextApproval · وحدة NextLife](assets/module-cover.webp)
+
+## الدور في NextLife
+
+يسجل قرار الشخص المخوّل بشأن نسخة المشروع التي خضعت للمراجعة.
+
+### النطاق وتدابير الحماية
+
+ترتبط الموافقة بالإصدار الذي خضع للمراجعة. ولا يجوز المضي استنادًا إلى موافقة أُبطلت أو عند غيابها.
+
+![NextApproval · مخطط علاقات الوحدة](assets/module-relationships.shared.svg)
+
+*يعرض المخطط علاقات التصميم، ولا يثبت وجود تكامل تشغيلي.*
+
+## الوحدات ذات الصلة
+
+- [NextResult](https://github.com/human-centered-computing/nextresult/blob/main/README.ar.md) · يقيّم المنافع والأضرار التي تلحق بالناس استنادًا إلى الملاحظات والأدلة الأخرى.
+- [NextAI](https://github.com/human-centered-computing/nextai/blob/main/README.ar.md) · بنية تحتية مشتركة للنماذج والأدوات تتحقق من الصلاحيات والموافقات المطلوبة قبل تنفيذ الإجراءات.
+- [NextCouncil](https://github.com/human-centered-computing/nextcouncil/blob/main/README.ar.md) · يضع أشخاص مخوّلون القواعد الأخلاقية ويبتّون في الموافقة على المشاريع ضمن نطاق صلاحياتهم، ويسجل NextApproval قراراتهم.
+- [NextRole](https://github.com/human-centered-computing/nextrole/blob/main/README.ar.md) · يحدد من يحق له تنفيذ كل إجراء، وضمن أي نطاق.
+
+## الوثائق الحالية
 
 > تم إعداد هذا المستودع الخاص استنادًا إلى مواصفات إطار العمل. يتطلب التنفيذ والإصدار والجاهزية التشغيلية مراجعة مستقلة. وتُحفظ المواد الأصلية وسجلها في إطار العمل.
 >

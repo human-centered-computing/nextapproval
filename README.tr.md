@@ -2,9 +2,26 @@
 
 **NextLife modülü.**
 
+**Dil seçimi:** [English](README.md) · [Türkçe](README.tr.md) · [Deutsch](README.de.md) · [العربية](README.ar.md) · [Kurmancî](README.ku.md) · [Español](README.es.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
+
 ![NextApproval: Yetkili insanın kararını kaydeder](assets/module-cover.webp)
 
-[English](README.md) · [Deutsch](README.de.md) · [Türkçe](README.tr.md) · [العربية](README.ar.md)
+## NextLife’taki görevi
+
+Yetkili insanın kararını incelenen proje sürümüyle ilişkilendirerek kaydeder.
+
+### Kapsam ve güvenceler
+
+Onay, incelenen sürüme bağlıdır. Geçersiz kılınmış veya bulunmayan onayla ilerlenemez.
+
+## İlgili modüller
+
+- [NextResult](https://github.com/human-centered-computing/nextresult/blob/main/README.tr.md) · Geri bildirim ve diğer kanıtlarla insanlara sağlanan faydayı ve olası zararları değerlendirir.
+- [NextAI](https://github.com/human-centered-computing/nextai/blob/main/README.tr.md) · Ortak model ve araç altyapısıdır. İşlem öncesinde yetkiyi ve gereken onayı denetler.
+- [NextCouncil](https://github.com/human-centered-computing/nextcouncil/blob/main/README.tr.md) · Yetkili kurul üyeleri etik kuralları belirler ve yetkileri kapsamındaki projeler hakkında onay kararı verir. NextApproval bu kararları kaydeder.
+- [NextRole](https://github.com/human-centered-computing/nextrole/blob/main/README.tr.md) · Kimin, hangi işlemi, hangi yetki sınırları içinde yapabileceğini tanımlar.
+
+## Mevcut dokümantasyon
 
 > Bu özel depo Framework tanımından başlatılmıştır. Geliştirme, sürüm ve işletim hazırlığı ayrı inceleme gerektirir. Asıl Framework malzemesi ve geçmişi korunur.
 >
