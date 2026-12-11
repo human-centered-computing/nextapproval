@@ -2,6 +2,8 @@
 
 # NextApproval
 
+[Ablauf und Algorithmus (Englisch)](docs/WORKFLOW.md)
+
 **NextLife-Modul.**
 
 ![NextApproval: Erfasst die befugte menschliche Entscheidung](assets/module-cover.webp)

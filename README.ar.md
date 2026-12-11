@@ -2,6 +2,8 @@
 
 # NextApproval
 
+[سير العمل والخوارزمية (بالإنجليزية)](docs/WORKFLOW.md)
+
 **وحدة NextLife.**
 
 ![NextApproval · وحدة NextLife](assets/module-cover.webp)

@@ -2,6 +2,8 @@
 
 # NextApproval
 
+[ワークフローとアルゴリズム（英語）](docs/WORKFLOW.md)
+
 **NextLifeモジュール.**
 
 ![NextApproval · NextLifeモジュール](assets/module-cover.webp)

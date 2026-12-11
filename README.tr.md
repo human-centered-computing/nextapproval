@@ -2,6 +2,8 @@
 
 # NextApproval
 
+[İş akışı ve algoritma](docs/WORKFLOW.tr.md)
+
 **NextLife modülü.**
 
 ![NextApproval: Yetkili insanın kararını kaydeder](assets/module-cover.webp)
