@@ -2,6 +2,8 @@
 
 # NextApproval
 
+[Flujo de trabajo y algoritmo (inglés)](docs/WORKFLOW.md)
+
 **Módulo de NextLife.**
 
 ![NextApproval · Módulo de NextLife](assets/module-cover.webp)

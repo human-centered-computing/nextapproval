@@ -2,6 +2,8 @@
 
 # NextApproval
 
+[Workflow and algorithm](docs/WORKFLOW.md)
+
 **NextLife module.**
 
 ![NextApproval: Records the authorized human decision](assets/module-cover.webp)
