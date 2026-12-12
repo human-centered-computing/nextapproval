@@ -25,7 +25,7 @@ Die Freigabe gilt für die geprüfte Fassung. Eine ersetzte oder fehlende Freiga
 
 ## Vorhandene Dokumentation
 
-> Dieses private Repository wurde anhand der Framework-Spezifikation eingerichtet. Implementierung, Veröffentlichung und Betriebsreife erfordern eine gesonderte Prüfung. Originalmaterial und Historie bleiben im Framework erhalten.
+> Dieses öffentliche Dokumentations-Repository basiert auf der Framework-Spezifikation. Implementierung, Veröffentlichung und Betriebsreife erfordern eine gesonderte Prüfung. Originalmaterial und Historie bleiben im Framework erhalten.
 >
 > [Quellspezifikation](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextApproval/README.de.md) · [Planung und Analyse](https://github.com/human-centered-computing/nextroadmap/tree/main/NextApproval)
 

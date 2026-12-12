@@ -25,7 +25,7 @@ The approval is tied to the reviewed version. A superseded or missing approval d
 
 ## Existing documentation
 
-> This private repository is initialized from the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
+> This public documentation repository is based on the Framework specification. Implementation, release and operational readiness require separate review. The original Framework material and history are preserved.
 >
 > [Source specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextApproval/README.md) · [Planning and analysis](https://github.com/human-centered-computing/nextroadmap/tree/main/NextApproval)
 
