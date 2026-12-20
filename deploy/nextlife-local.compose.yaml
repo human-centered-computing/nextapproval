@@ -1,0 +1,19 @@
+services:
+  api:
+    build:
+      context: ..
+    environment:
+      ISSUER_URI: http://nextlife.localhost/id/realms/nextlife
+      JWKS_URI: http://nextlife.localhost/id/realms/nextlife/protocol/openid-connect/certs
+      NEXTAPPROVAL_AUDIENCE: nextapproval-api
+    volumes:
+      - data:/app/data
+    networks:
+      nextlife:
+        aliases: [hcc-nextapproval-api]
+volumes:
+  data: {}
+networks:
+  nextlife:
+    external: true
+    name: ${HCC_INGRESS_NETWORK:?Set the existing NextLife local ingress network}

@@ -1,0 +1,14 @@
+FROM maven:3.10.2-eclipse-temurin-25-noble@sha256:683ef25a79a554853a86074418a2c9873edf9feebfca6d305baaddce3f22d42a AS build
+WORKDIR /build
+COPY backend/pom.xml ./pom.xml
+COPY backend/src/ ./src/
+RUN --mount=type=cache,target=/root/.m2 mvn -B verify
+FROM eclipse-temurin:25.0.5.1_2-jre-noble@sha256:22979b66470fe2b26bfe2716793388ddcc131cc6965772f1d0383c8154138fdd
+WORKDIR /app
+RUN apt-get update && apt-get install -y --no-install-recommends fontconfig fonts-noto-core fonts-noto-cjk && rm -rf /var/lib/apt/lists/*
+COPY --from=build /build/target/nextapproval-0.1.0-SNAPSHOT.jar /app/nextapproval.jar
+RUN mkdir -p /app/data && chown 10001:10001 /app/data
+USER 10001:10001
+ENV BIND_ADDRESS=0.0.0.0 DATABASE_URL=jdbc:h2:file:/app/data/nextapproval
+EXPOSE 8218
+ENTRYPOINT ["java","-jar","/app/nextapproval.jar"]

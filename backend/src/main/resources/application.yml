@@ -1,0 +1,25 @@
+server:
+  address: ${BIND_ADDRESS:127.0.0.1}
+  port: ${PORT:8218}
+  error:
+    include-message: never
+    include-stacktrace: never
+spring:
+  datasource:
+    url: ${DATABASE_URL:jdbc:h2:file:./data/nextapproval}
+  sql:
+    init:
+      mode: always
+  servlet:
+    multipart:
+      max-file-size: 5MB
+      max-request-size: 5MB
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${ISSUER_URI:http://nextlife.localhost/id/realms/nextlife}
+          jwk-set-uri: ${JWKS_URI:http://nextlife.localhost/id/realms/nextlife/protocol/openid-connect/certs}
+nextapproval:
+  directory-url: ${NEXTAPPROVAL_DIRECTORY_URL:http://nextlife.localhost/api/nextrole/users/search}
+  audience: ${NEXTAPPROVAL_AUDIENCE:nextapproval-api}

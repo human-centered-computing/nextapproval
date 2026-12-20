@@ -1,0 +1,31 @@
+# Add this service to the existing NextLife gateway network. No public API port.
+services:
+  api:
+    build:
+      context: ..
+    restart: unless-stopped
+    environment:
+      ISSUER_URI: ${NEXTID_ISSUER_URI:?Set existing NextID issuer}
+      JWKS_URI: ${NEXTID_JWKS_URI:?Set existing NextID JWKS URL}
+      NEXTAPPROVAL_AUDIENCE: nextapproval-api
+      NEXTAPPROVAL_SIGNER_CERT_DIR: /run/nextapproval/certificates
+      NEXTAPPROVAL_SIGNER_BINDINGS_FILE: /run/nextapproval/signer-bindings.properties
+      NEXTAPPROVAL_SIGNER_TRUST_FILE: /run/nextapproval/trusted-signing-cas.pem
+      NEXTAPPROVAL_SIGNER_OCSP_URL: ${NEXTAPPROVAL_SIGNER_OCSP_URL:?Set verified issuing service OCSP URL}
+    volumes:
+      - nextapproval_data:/app/data
+      - type: bind
+        source: ${NEXTAPPROVAL_SIGNER_POLICY_DIR:?Set validated read-only policy directory}
+        target: /run/nextapproval
+        read_only: true
+        bind:
+          create_host_path: false
+    networks:
+      ingress:
+        aliases: [hcc-nextapproval-api]
+volumes:
+  nextapproval_data: {}
+networks:
+  ingress:
+    external: true
+    name: ${HCC_INGRESS_NETWORK:?Set the existing NextLife gateway network}
