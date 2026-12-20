@@ -1,0 +1,6 @@
+# Insert inside the NextLife local gateway server block.
+location ^~ /api/nextapproval/ {
+    client_max_body_size 6m;
+    set $module http://hcc-nextapproval-api:8218;
+    proxy_pass $module;
+}

@@ -1,0 +1,15 @@
+services:
+  api:
+    environment:
+      NEXTAPPROVAL_STORAGE_URL: http://hcc-nextstorage-api:8099/api/nextstorage
+      NEXTAPPROVAL_STORAGE_TOKEN_URL: http://nextlife.localhost/id/realms/nextlife/protocol/openid-connect/token
+      NEXTAPPROVAL_STORAGE_CLIENT_ID: nextapproval-storage-local
+      NEXTAPPROVAL_STORAGE_SECRET_FILE: /run/nextapproval/storage-client.secret
+      NEXTAPPROVAL_STORAGE_TENANT: nextlife-local
+    volumes:
+      - type: bind
+        source: ${NEXTSTORAGE_LOCAL_RUNTIME:?}/approval-storage.secret
+        target: /run/nextapproval/storage-client.secret
+        read_only: true
+        bind:
+          create_host_path: false
