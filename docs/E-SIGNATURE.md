@@ -21,6 +21,12 @@ A real ledger anchor is optional and starts only after signature validation and 
 - AI may summarize the document, expose edits and flag risks. It may not acquire signing authority or sign for a human. Show the full, frozen document alongside any AI summary before explicit acceptance.
 - Keep the document, signature, verification evidence and any required trusted time evidence exportable so they can be examined again after a provider change. Set retention and revalidation by institutional policy.
 
+## Visual mark for electronic approval
+
+Use a transparent PNG as NextApprove’s display mark, alongside the explicit label **Internal approval recorded**, only when an authorized person’s matching revision has a valid recorded internal approval. Withhold it for pending, rejected, or stale records. Qualified signatures have a separate verification state; the visual mark is not a legal electronic seal or cryptographic evidence.
+
+If the mark must be embedded in a PDF that requires a qualified signature, include it in the document before signing and have the person review that exact rendition. Do not edit the signed PDF to add the mark afterwards. A badge in the application UI does not change document bytes. [Signed PDF limitations](https://helpx.adobe.com/acrobat/desktop/e-sign-documents/learn-about-signatures/signed-pdf-limitations.html)
+
 The sample Python state flow accepts synthetic actors only, distinguishes internal approval from provider unavailability, and demonstrates a local randomized commitment with no network or signature. A real pilot needs an authorized provider integration, test certificate, synthetic documents and a workflow owner. No real secrets, certificates or sensitive documents belong in this public repository.
 
 [Law No. 5070](https://www.mevzuat.gov.tr/mevzuatmetin/1.5.5070.pdf) · [BTK provider list](https://www.btk.gov.tr/elektronik-sertifika-hizmet-saglayicilari) · [NextCouncil voting draft](https://github.com/human-centered-computing/nextcouncil/pull/13)

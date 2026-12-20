@@ -25,6 +25,12 @@
 - Yapay zekâ belgeyi özetleyebilir, farkları ve riskleri işaretleyebilir. Gerçek imza yetkisini alamaz, insan adına imza atamaz. İmzalayan, yapay zekâ özetinin yanında bağlayıcı metnin tamamını ve incelemiş olduğu kesin sürümü görür.
 - Belge, imza, doğrulama dayanağı ve gerekiyorsa zaman kanıtı, sağlayıcı değişse bile dışa aktarılabilir ve yeniden incelenebilir tutulur. Saklama süresi ve yeniden doğrulama koşulları kurum politikasıyla tanımlanır.
 
+## Elektronik onay mührü
+
+Arka planı şeffaf PNG, NextApprove’un görsel onay işaretidir. **İç onay kaydedildi** etiketinin yanında, yalnız yetkili insanın o belge sürümü için verdiği geçerli iç onay varsa gösterilir. İmza bekleyen, reddedilen veya sürümü değişen belgede bu işaret görünmez. Güvenli e-imza sonucunu ayrı durum ve açıklamayla göster; görsel mühür, hukuki elektronik mühür veya kriptografik imza kanıtı değildir.
+
+Güvenli e-imza gereken bir PDF’de mühür belgenin parçası olacaksa, önce imzalanacak görünüme eklenir ve kullanıcı aynı dosyayı görüp imzalar. İmzalı PDF’ye sonradan görsel eklenmez. Sadece NextApprove arayüzündeki durum rozeti dosya baytlarını değiştirmez. [İmzalı PDF’lerde işlem sınırları](https://helpx.adobe.com/acrobat/desktop/e-sign-documents/learn-about-signatures/signed-pdf-limitations.html)
+
 ## Bu PR’daki sınır
 
 Python denemesi yalnız yapay kullanıcı ve belge özetleriyle çalışır. GitHub iç onayı e-imza gereksinimini karşılamaz. Sağlayıcı yoksa güvenli e-imza adımı bekler. Zincir örneği sadece taahhüt üretimini gösterir; ağ seçmez, işlem göndermez, ücret doğurmaz ve imza üretmez.
