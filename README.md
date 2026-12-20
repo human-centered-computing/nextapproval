@@ -2,6 +2,8 @@
 
 # NextApproval
 
+[NextApprove · Qualified e-signature and ledger evidence pilot](docs/E-SIGNATURE.md)
+
 [Workflow and algorithm](docs/WORKFLOW.md)
 
 **NextLife module.**

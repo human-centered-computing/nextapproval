@@ -2,6 +2,8 @@
 
 # NextApproval
 
+[NextApprove · Güvenli e-imza ve zincir kanıtı denemesi](docs/E-SIGNATURE.tr.md)
+
 [İş akışı ve algoritma](docs/WORKFLOW.tr.md)
 
 **NextLife modülü.**
